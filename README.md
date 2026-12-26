@@ -1,6 +1,6 @@
 # Programme
 
-**A native soccer scorebook for iPadOS, built for the person beside the field who has a few seconds to record what just happened before play moves on.**
+**A native soccer scorebook for iPadOS**
 
 Programme is designed for accurate high-school soccer statistics without turning the iPad into a dashboard the scorer has to stare at. It keeps the live workflow fast, works offline, recovers interrupted matches, and derives every official statistic from the event history that justifies it.
 
